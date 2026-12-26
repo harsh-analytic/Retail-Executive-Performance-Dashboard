@@ -285,9 +285,5 @@ The dashboard enables business stakeholders to monitor performance through a sin
 
 # 👨‍💻 Author
 
-**Harsh**
-
-B.Tech, Electrical Engineering  
-Delhi Technological University (DTU)
-
-**Interested in:** Business Analytics • Data Analytics • Business Intelligence
+**Harsh** — B.Tech, Electrical Engineering, Delhi Technological University (DTU, '26).  
+Software Engineer (Python · FastAPI · React/TypeScript · PostgreSQL) | See flagship project: **[NEXUS (Live RAG Platform)](https://nexus-ai-sage-nu.vercel.app)** · [GitHub](https://github.com/harsh-analytic/nexus-ai) · [LinkedIn](https://www.linkedin.com/in/harsh-analytic/)
